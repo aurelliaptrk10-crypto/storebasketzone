@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>BasketZone | Produk</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f2f2f2;
+        }
+
+        header {
+            background: linear-gradient(to right, #b30000, #000);
+            color: white;
+            padding: 35px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 38px;
+        }
+
+        nav {
+            background-color: black;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: red;
+        }
+
+        .container {
+            padding: 40px;
+        }
+
+        .judul {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #b30000;
+        }
+
+        .produk-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .produk-card {
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            padding: 20px;
+            text-align: center;
+        }
+
+        .produk-card img {
+            width: 100%;
+            height: 180px;
+            object-fit: contain;
+            border-radius: 8px;
+        }
+
+        .produk-card h3 {
+            color: #b30000;
+            margin: 15px 0 10px;
+        }
+
+        .produk-card p {
+            font-size: 14px;
+        }
+
+        .harga {
+            font-weight: bold;
+            margin: 10px 0;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #b30000;
+            color: white;
+            padding: 10px 15px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background-color: black;
+        }
+
+        footer {
+            background-color: black;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+    </style>
+
+    <script>
+        function tampilkanWaktu() {
+            let waktu = new Date();
+            document.getElementById("jam").innerHTML =
+                waktu.getHours().toString().padStart(2, '0') + ":" +
+                waktu.getMinutes().toString().padStart(2, '0') + ":" +
+                waktu.getSeconds().toString().padStart(2, '0');
+        }
+        setInterval(tampilkanWaktu, 1000);
+    </script>
+</head>
+
+<body onload="tampilkanWaktu()">
+
+    <!-- ===== HEADER ===== -->
+    <header>
+        <h1>Produk BasketZone</h1>
+        <p>Perlengkapan Basket Berkualitas</p>
+        <p>Waktu Sekarang : <span id="jam"></span></p>
+    </header>
+
+    <!-- ===== NAVIGASI ===== -->
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="produk.html">Produk</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <!-- ===== CONTENT ===== -->
+    <div class="container">
+        <h2 class="judul">Daftar Produk</h2>
+
+        <div class="produk-grid">
+
+            <!-- Sepatu Basket -->
+            <div class="produk-card">
+                <img src="images/sepatu.jpg" alt="Sepatu Basket">
+                <h3>Sepatu Basket</h3>
+                <p>Sepatu basket nyaman dan kuat untuk performa maksimal.</p>
+                <p class="harga">Rp 750.000</p>
+                <a href="gallery.html#sepatu-basket" class="btn">Lihat Detail</a>
+            </div>
+
+            <!-- Bola Basket -->
+            <div class="produk-card">
+                <img src="images/bola.jpg" alt="Bola Basket">
+                <h3>Bola Basket</h3>
+                <p>Bola basket standar kompetisi nasional.</p>
+                <p class="harga">Rp 250.000</p>
+                <a href="gallery.html#bola-basket" class="btn">Lihat Detail</a>
+            </div>
+
+            <!-- Jersey Basket -->
+            <div class="produk-card">
+                <img src="images/jersey1.jpg" alt="Jersey Basket">
+                <h3>Jersey Basket</h3>
+                <p>Jersey basket dengan bahan adem dan nyaman.</p>
+                <p class="harga">Rp 180.000</p>
+                <a href="gallery.html#jersey-basket" class="btn">Lihat Detail</a>
+            </div>
+
+            <!-- Ring Basket -->
+            <div class="produk-card">
+                <img src="images/ring.jpg" alt="Ring Basket">
+                <h3>Ring Basket</h3>
+                <p>Ring basket kuat dan tahan lama untuk latihan.</p>
+                <p class="harga">Rp 1.200.000</p>
+                <a href="gallery.html#ring-basket" class="btn">Lihat Detail</a>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <p>
+           © 2025 Aurellia Putri Kurniawan | 251011700039 | 01SIFP001<br>
+        </p>
+    </footer>
+
+</body>
+</html>

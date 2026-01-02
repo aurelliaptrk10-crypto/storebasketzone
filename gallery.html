@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>BasketZone | Gallery</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f2f2f2;
+        }
+
+        header {
+            background: linear-gradient(to right, #b30000, #000);
+            color: white;
+            padding: 35px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 38px;
+        }
+
+        nav {
+            background-color: black;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: red;
+        }
+
+        .container {
+            padding: 40px;
+        }
+
+        .judul {
+            text-align: center;
+            color: #b30000;
+            margin-bottom: 30px;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .gallery-card {
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            padding: 20px;
+            text-align: center;
+        }
+
+        .gallery-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: contain;
+            border-radius: 8px;
+        }
+
+        .gallery-card h3 {
+            color: #b30000;
+            margin-top: 15px;
+        }
+
+        .gallery-card p {
+            font-size: 14px;
+        }
+
+        footer {
+            background-color: black;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+    </style>
+
+    <script>
+        function tampilkanWaktu() {
+            let waktu = new Date();
+            document.getElementById("jam").innerHTML =
+                waktu.getHours().toString().padStart(2, '0') + ":" +
+                waktu.getMinutes().toString().padStart(2, '0') + ":" +
+                waktu.getSeconds().toString().padStart(2, '0');
+        }
+        setInterval(tampilkanWaktu, 1000);
+    </script>
+</head>
+
+<body onload="tampilkanWaktu()">
+
+    <!-- ===== HEADER ===== -->
+    <header>
+        <h1>Gallery Produk BasketZone</h1>
+        <p>Koleksi Gambar & Deskripsi Produk</p>
+        <p>Waktu Sekarang : <span id="jam"></span></p>
+    </header>
+
+    <!-- ===== NAVIGASI ===== -->
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="produk.html">Produk</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <!-- ===== CONTENT ===== -->
+    <div class="container">
+        <h2 class="judul">Gallery Produk</h2>
+
+        <div class="gallery-grid">
+
+            <!-- Sepatu Basket -->
+            <div class="gallery-card" id="sepatu-basket">
+                <img src="images/sepatu.jpg" alt="Sepatu Basket">
+                <h3>Sepatu Basket</h3>
+                <p>
+                    Sepatu basket berkualitas tinggi dengan desain sporty,
+                    sol kuat, dan nyaman digunakan saat latihan maupun pertandingan.
+                </p>
+            </div>
+
+            <!-- Bola Basket -->
+            <div class="gallery-card" id="bola-basket">
+                <img src="images/bola.jpg" alt="Bola Basket">
+                <h3>Bola Basket</h3>
+                <p>
+                    Bola basket standar kompetisi nasional dengan daya pantul
+                    yang stabil dan bahan tahan lama.
+                </p>
+            </div>
+
+            <!-- Jersey Basket -->
+            <div class="gallery-card" id="jersey-basket">
+                <img src="images/jersey1.jpg" alt="Jersey Basket">
+                <h3>Jersey Basket</h3>
+                <p>
+                    Jersey basket berbahan adem, ringan, menyerap keringat,
+                    dan nyaman digunakan untuk aktivitas olahraga.
+                </p>
+            </div>
+
+            <!-- Ring Basket -->
+            <div class="gallery-card" id="ring-basket">
+                <img src="images/ring.jpg" alt="Ring Basket">
+                <h3>Ring Basket</h3>
+                <p>
+                    Ring basket berkualitas tinggi dengan rangka kuat,
+                    cocok digunakan untuk latihan maupun pertandingan.
+                </p>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <p>
+            © 2025 Aurellia Putri Kurniawan | 251011700039 | 01SIFP001<br>
+        </p>
+    </footer>
+
+</body>
+</html>
+
